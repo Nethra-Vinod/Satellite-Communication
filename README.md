@@ -43,19 +43,6 @@ python server.py
 python validate_end_to_end.py
 ```
 
-## GitHub setup
-
-After creating the GitHub repository, run:
-
-```bash
-git init
-git add .
-git commit -m "Initial project import"
-git branch -M main
-git remote add origin <your-github-repo-url>
-git push -u origin main
-```
-
 ## Notes
 
 This project includes both MATLAB-based analysis and a browser-based dashboard. The frontend is the most interactive way to inspect the orbit, channel behavior, and telemetry overlays.
