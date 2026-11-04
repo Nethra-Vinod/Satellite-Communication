@@ -1,0 +1,30 @@
+# Node / frontend
+web_dashboard/node_modules/
+web_dashboard/dist/
+web_dashboard/.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment files
+.env
+.env.*
+
+# Local data (if you want to keep generated outputs out of Git)
+# Uncomment only if you do not want to track generated artifacts.
+# dataset/
+# results/
