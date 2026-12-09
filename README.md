@@ -1,6 +1,6 @@
 # Satellite Communication Digital Twin
 
-A simulation and visualization project for satellite communication links, orbit geometry, channel effects, and digital-twin-style monitoring.
+Satellite Communication Digital Twin is a simulation and visualization project for exploring satellite communication links. It combines orbit and link geometry with channel effects such as rain attenuation, Doppler shift, and Rician fading. MATLAB analysis and a browser-based dashboard bring these simulations and adaptive modulation behavior together. Use the dashboard to explore link conditions and view the system's telemetry.
 
 ## Project structure
 
